@@ -1,6 +1,20 @@
 import html from "choo/html";
 var sc = [
   {
+    start: new Date("December 18, 2026"),
+    title: "Performing Code{s}",
+    type: ["lecture"],
+    topic: ["hydra", "algorithm"],
+    venue: "Lucerne University of Applied Sciences and Arts (Switzerland)",
+    image: "/2026-12-18-hslu.png",
+    collab: ["Naoto Hieda", "Joana Chicau"],
+    links: [],
+    desc: html`<div>
+"In this course we will collectively analyse the theory behind artistic projects and approaches. We will engage in a series of practical explorations using algorithmic processes and programming languages (JavaScript) for performing a sequence of actions. At the end, students will present their works in a WIP show." <br />
+Screenshot of performance "the dancing A" by Jana and Nina
+</div>`
+  },
+  {
     start: new Date("November 10, 2026"),
     title: "grid.glitches.me",
     type: ["lecture"],
